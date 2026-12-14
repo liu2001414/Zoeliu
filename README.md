@@ -1,5 +1,9 @@
 # 04 Zoeliu — GitHub README Editing Guide
 
+## Start here
+
+[05 Quick Start: Edit and Preview a GitHub README](quick-start.md)
+
 ## Project proposal
 
 **Product:** GitHub  
@@ -30,3 +34,7 @@ I’ll use GitHub’s web Markdown editor and Preview to check how headings, lin
 ## Earlier practice
 
 [Create a private GitHub repository with a README](practice/04-github-repository-guide.md)
+
+## Reference
+
+I used the [GitHub Hello World tutorial](https://docs.github.com/en/get-started/using-github/hello-world) as a structural reference. I put account and access requirements before the steps and ended with a visible check so a first-time reader can confirm that the draft renders correctly.
