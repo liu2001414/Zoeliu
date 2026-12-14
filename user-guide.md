@@ -39,4 +39,4 @@ Open `README.md` on the branch you committed to. Confirm that the updated text a
 
 ### Check the result
 
-Check that the commit includes your README edit.
+In the `README.md` diff, confirm that your new wording appears in the added lines. If you replaced text, confirm that the old wording appears in the removed lines. Check that the commit message describes that same change.
