@@ -1,8 +1,9 @@
 # 04 Zoeliu — GitHub README Editing Guide
 
-## Start here
+## Guides
 
-[05 Quick Start: Edit and Preview a GitHub README](quick-start.md)
+- [05 Quick Start: Edit and Preview a GitHub README](quick-start.md)
+- [06 User Guide: Save and Trace GitHub README Changes](user-guide.md)
 
 ## Project proposal
 
