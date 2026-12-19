@@ -4,6 +4,7 @@
 
 - [05 Quick Start: Edit and Preview a GitHub README](quick-start.md)
 - [06 User Guide: Save and Trace GitHub README Changes](user-guide.md)
+- [07 FAQ: Editing a README on GitHub](faq.md)
 
 ## Project proposal
 
