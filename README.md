@@ -6,6 +6,11 @@
 - [06 User Guide: Save and Trace GitHub README Changes](user-guide.md)
 - [07 FAQ: Editing a README on GitHub](faq.md)
 
+## Session 8 review
+
+- [08 Review Report: AI-assisted edit, peer feedback, and verification](review-report.md)
+- [AI editing instructions](AGENTS.md)
+
 ## Project proposal
 
 **Product:** GitHub  
